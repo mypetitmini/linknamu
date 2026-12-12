@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="노트북으로 코딩하는 귀여운 고양이">
+  <defs>
+    <clipPath id="c"><circle cx="150" cy="150" r="150"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="300" height="300" fill="#FFB35C"/>
+    <!-- 배경 코드 기호 -->
+    <g font-family="monospace" font-weight="bold" fill="#FFFFFF" fill-opacity="0.45" font-size="28">
+      <text x="22" y="62">&lt;/&gt;</text>
+      <text x="224" y="52">{ }</text>
+      <text x="236" y="150">;</text>
+      <text x="16" y="140">( )</text>
+    </g>
+    <!-- 귀 -->
+    <path d="M78 112 L88 50 L130 86 Z" fill="#FFF4E6" stroke="#5A3A22" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M222 112 L212 50 L170 86 Z" fill="#FFF4E6" stroke="#5A3A22" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M91 98 L95 68 L116 86 Z" fill="#FFB6C1"/>
+    <path d="M209 98 L205 68 L184 86 Z" fill="#FFB6C1"/>
+    <!-- 얼굴 -->
+    <ellipse cx="150" cy="140" rx="76" ry="62" fill="#FFF4E6" stroke="#5A3A22" stroke-width="5"/>
+    <!-- 이마 줄무늬 -->
+    <path d="M150 80 V98 M133 83 L136 98 M167 83 L164 98" stroke="#F29A3D" stroke-width="5" stroke-linecap="round"/>
+    <!-- 안경 -->
+    <circle cx="120" cy="138" r="21" fill="#FFFFFF" fill-opacity="0.55" stroke="#2F3E5C" stroke-width="5"/>
+    <circle cx="180" cy="138" r="21" fill="#FFFFFF" fill-opacity="0.55" stroke="#2F3E5C" stroke-width="5"/>
+    <path d="M141 136 H159" stroke="#2F3E5C" stroke-width="5" stroke-linecap="round"/>
+    <!-- 눈 -->
+    <circle cx="121" cy="140" r="8" fill="#3B2A1E"/>
+    <circle cx="179" cy="140" r="8" fill="#3B2A1E"/>
+    <circle cx="124" cy="137" r="3" fill="#FFFFFF"/>
+    <circle cx="182" cy="137" r="3" fill="#FFFFFF"/>
+    <!-- 볼터치 -->
+    <ellipse cx="99" cy="164" rx="11" ry="7" fill="#FF9AA8" fill-opacity="0.7"/>
+    <ellipse cx="201" cy="164" rx="11" ry="7" fill="#FF9AA8" fill-opacity="0.7"/>
+    <!-- 코, 입 -->
+    <path d="M144 160 H156 L150 168 Z" fill="#FF7F95"/>
+    <path d="M150 168 Q150 178 140 178 M150 168 Q150 178 160 178" fill="none" stroke="#5A3A22" stroke-width="4" stroke-linecap="round"/>
+    <!-- 수염 -->
+    <path d="M84 168 L62 162 M84 176 L62 180 M216 168 L238 162 M216 176 L238 180" stroke="#5A3A22" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- 노트북 -->
+    <path d="M88 214 L100 188 H200 L212 214 Z" fill="#3A4A6B" stroke="#2F3E5C" stroke-width="5" stroke-linejoin="round"/>
+    <text x="150" y="209" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="14" fill="#7CF5C0">&lt;/&gt;</text>
+    <rect x="62" y="214" width="176" height="86" rx="10" fill="#C9D1E0" stroke="#2F3E5C" stroke-width="5"/>
+    <rect x="86" y="230" width="128" height="9" rx="3" fill="#9AA6BD"/>
+    <rect x="86" y="246" width="128" height="9" rx="3" fill="#9AA6BD"/>
+    <!-- 앞발 (타이핑) -->
+    <ellipse cx="118" cy="226" rx="20" ry="13" fill="#FFF4E6" stroke="#5A3A22" stroke-width="5"/>
+    <ellipse cx="182" cy="226" rx="20" ry="13" fill="#FFF4E6" stroke="#5A3A22" stroke-width="5"/>
+    <path d="M110 227 V231 M118 227 V232 M126 227 V231 M174 227 V231 M182 227 V232 M190 227 V231" stroke="#F29A3D" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
